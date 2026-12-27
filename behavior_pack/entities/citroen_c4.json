@@ -1,0 +1,48 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "sportxcar:citroen_c4",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["car", "inanimate", "mob"]
+      },
+      "minecraft:collision_box": [
+        {
+          "width": 1.65,
+          "height": 1.15
+        }
+      ],
+      "minecraft:health": {
+        "value": 58,
+        "max": 58
+      },
+      "minecraft:movement": {
+        "value": 0.41
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "family_types": ["player"],
+        "interact_text": "Citroen C4'e Bin",
+        "seats": [
+          {
+            "position": [0.0, 0.66, 0.0],
+            "min_rider_count": 0,
+            "max_rider_count": 1,
+            "lock_rider_rotation": 0
+          }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:physics": {}
+    }
+  }
+}
