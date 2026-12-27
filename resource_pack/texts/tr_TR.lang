@@ -1,0 +1,21 @@
+entity.sportxcar:bmw_m3.name=BMW M3
+entity.sportxcar:bmw_m4.name=BMW M4
+entity.sportxcar:bmw_m5.name=BMW M5
+entity.sportxcar:mercedes_benz.name=Mercedes Benz
+entity.sportxcar:mercedes_sport.name=Mercedes Sport
+entity.sportxcar:mercedes_pro.name=Mercedes Pro
+entity.sportxcar:citroen_c3.name=Citroen C3
+entity.sportxcar:citroen_c4.name=Citroen C4
+entity.sportxcar:citroen_c5.name=Citroen C5
+entity.sportxcar:bugatti_chiron.name=Bugatti Chiron
+
+item.spawn_egg.entity.sportxcar:bmw_m3.name=BMW M3 Yumurtasi
+item.spawn_egg.entity.sportxcar:bmw_m4.name=BMW M4 Yumurtasi
+item.spawn_egg.entity.sportxcar:bmw_m5.name=BMW M5 Yumurtasi
+item.spawn_egg.entity.sportxcar:mercedes_benz.name=Mercedes Benz Yumurtasi
+item.spawn_egg.entity.sportxcar:mercedes_sport.name=Mercedes Sport Yumurtasi
+item.spawn_egg.entity.sportxcar:mercedes_pro.name=Mercedes Pro Yumurtasi
+item.spawn_egg.entity.sportxcar:citroen_c3.name=Citroen C3 Yumurtasi
+item.spawn_egg.entity.sportxcar:citroen_c4.name=Citroen C4 Yumurtasi
+item.spawn_egg.entity.sportxcar:citroen_c5.name=Citroen C5 Yumurtasi
+item.spawn_egg.entity.sportxcar:bugatti_chiron.name=Bugatti Chiron Yumurtasi
