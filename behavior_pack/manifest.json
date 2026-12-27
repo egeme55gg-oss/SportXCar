@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SportXCar BP",
+    "description": "SportXCar 26.60 spor arac eklentisi",
+    "uuid": "55555555-5555-4555-8555-555555555555",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 60]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "66666666-6666-4666-8666-666666666666",
+      "version": [1, 0, 0]
+    }
+  ]
+}
