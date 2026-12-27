@@ -1,0 +1,48 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "sportxcar:bmw_m3",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["car", "inanimate", "mob"]
+      },
+      "minecraft:collision_box": [
+        {
+          "width": 1.6,
+          "height": 1.1
+        }
+      ],
+      "minecraft:health": {
+        "value": 60,
+        "max": 60
+      },
+      "minecraft:movement": {
+        "value": 0.45
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "family_types": ["player"],
+        "interact_text": "BMW M3'e Bin",
+        "seats": [
+          {
+            "position": [0.0, 0.65, 0.0],
+            "min_rider_count": 0,
+            "max_rider_count": 1,
+            "lock_rider_rotation": 0
+          }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:physics": {}
+    }
+  }
+}
