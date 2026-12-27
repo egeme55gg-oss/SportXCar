@@ -1,0 +1,48 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "sportxcar:bugatti_chiron",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["car", "inanimate", "mob"]
+      },
+      "minecraft:collision_box": [
+        {
+          "width": 1.8,
+          "height": 1.0
+        }
+      ],
+      "minecraft:health": {
+        "value": 75,
+        "max": 75
+      },
+      "minecraft:movement": {
+        "value": 0.62
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "family_types": ["player"],
+        "interact_text": "Bugatti Chiron'a Bin",
+        "seats": [
+          {
+            "position": [0.0, 0.6, 0.0],
+            "min_rider_count": 0,
+            "max_rider_count": 1,
+            "lock_rider_rotation": 0
+          }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:physics": {}
+    }
+  }
+}
