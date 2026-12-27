@@ -1,0 +1,17 @@
+resource_pack/
+├── manifest.json
+├── entity/
+│   ├── bmw_m3.json
+│   ├── bmw_m4.json
+│   ├── bmw_m5.json
+│   ├── mercedes_benz.json
+│   ├── mercedes_sport.json
+│   ├── mercedes_pro.json
+│   ├── citroen_c3.json
+│   ├── citroen_c4.json
+│   ├── citroen_c5.json
+│   └── bugatti_chiron.json
+└── texts/
+    ├── languages.json
+    ├── en_US.lang
+    └── tr_TR.lang
